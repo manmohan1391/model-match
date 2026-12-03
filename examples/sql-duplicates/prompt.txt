@@ -1,0 +1,1 @@
+Use the study-solver agent to fix this query. Each student should appear only once: SELECT s.name FROM students s JOIN marks m ON m.student_id = s.id;

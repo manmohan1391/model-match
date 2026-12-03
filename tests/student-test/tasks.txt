@@ -1,0 +1,14 @@
+/model-match Task 1 (Python bug): Fix this function. It must merge overlapping or touching study slots, work on unsorted input, return a sorted list of tuples, return [] for empty input, and never change the input list. Reply with the full function in one ```python code block.
+def merge_slots(slots):
+    merged = [slots[0]]
+    for start, end in slots[1:]:
+        if start < merged[-1][1]:
+            merged[-1] = (merged[-1][0], end)
+        else:
+            merged.append((start, end))
+    return merged
+Task 2 (DBMS): Table students(id, name, branch, marks). Write one SQLite query that returns branch, name, marks for every student with the second-highest distinct marks in their branch. Include ties, ignore NULL marks, leave out branches with no second-highest marks, and order by branch, then name. Reply with the query in one ```sql code block.
+Task 3 (Probability): Roll 5 fair six-sided dice. What is the exact probability that the sum is 17 and at least 3 different numbers appear? End with one line: ANSWER3: followed by the fraction in lowest terms.
+Task 4 (Summary): Summarise this text: "Cellular respiration is the process in which cells break down glucose, usually with oxygen. It begins in the cytoplasm with glycolysis and continues in the mitochondria. It releases energy that is stored in ATP, with carbon dioxide and water as waste products." Rules: exactly 3 sentences, each 8 to 12 words long; include the words glucose and mitochondria; never use the word energy; the last word must be cells. Put only the summary between <summary> and </summary>.
+Task 5 (Logic puzzle): Six students (Asha, Bilal, Chitra, Dev, Esha, Farhan) submitted a project one after another. Asha was before Bilal. Dev was immediately after Chitra. Esha was neither first nor last. Farhan was exactly 2 places after Asha. Dev was after Bilal. Chitra was not 4th. Esha was before Chitra. Bilal was before Esha. End with one line: ANSWER5: followed by the six names in order, separated by commas.
+Correct answer for Task 3: 125/1296. Correct answer for Task 5: Asha, Bilal, Farhan, Esha, Chitra, Dev. For tasks 1, 2 and 4, check the stated rules.
